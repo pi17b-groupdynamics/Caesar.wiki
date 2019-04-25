@@ -189,13 +189,13 @@ User Interfaces
 >   Смотри документы:
 
 Main.png
-
+![Main.PNG](https://github.com/pi17b-groupdynamics/Caesar/blob/master/Main.PNG?raw=true)
 Авторизация.jpg
-
+![Авторизация.jpg](https://github.com/pi17b-groupdynamics/Caesar/blob/master/%D0%90%D0%B2%D1%82%D0%BE%D1%80%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F.jpg?raw=true)
 Настройки.jpg
-
+![Настройки.jpg](https://github.com/pi17b-groupdynamics/Caesar/blob/master/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B8.jpg?raw=true)
 Регистрация.jpg
-
+![Регистрация.jpg](https://github.com/pi17b-groupdynamics/Caesar/blob/master/%D0%A0%D0%B5%D0%B3%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8F.jpg?raw=true)
 Hardware Interfaces
 -------------------
 
