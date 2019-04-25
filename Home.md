@@ -1,7 +1,7 @@
 
 # Сaesar encryption
 
-### Will be create by  Bozhenko Dmitry, Kolodiy Kirill, [Bondarenko Vadim](https://github.com/pi17b-groupdynamics/Caesar/wiki/Bondarenko-Vadim), Simonov Dmitry
+### Will be create by  [Bozhenko Dmitry](https://github.com/pi17b-groupdynamics/Caesar/wiki/Bozhenko-Dmitry), Kolodiy Kirill, [Bondarenko Vadim](https://github.com/pi17b-groupdynamics/Caesar/wiki/Bondarenko-Vadim), Simonov Dmitry
 
 ##  Task content
 Шифрование и дешифровка методом Цезаря.
